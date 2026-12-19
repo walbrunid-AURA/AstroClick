@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AstroClicker</string>
+    <string name="service_description">Permite que o AstroClicker toque na tela por você, no ponto e no intervalo que você escolher. Ele não lê o conteúdo dos seus apps.</string>
+</resources>
